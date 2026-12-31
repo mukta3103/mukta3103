@@ -59,8 +59,6 @@
 
 ### 📊 GitHub Stats
 
-### 📊 GitHub Stats
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mukta3103&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
