@@ -25,8 +25,9 @@
 
 | Project | Tech Stack | Highlights |
 | :--- | :--- | :--- |
-| **AWS EKS Microservices Pipeline** | `Terraform` `EKS` `Docker` `GitHub Actions` `ECR` `Route 53` `Prometheus` `Grafana` | End-to-end infrastructure provisioning and automated microservices deployment with observability |
-| **3-Tier Production DevSecOps CI/CD** | `Jenkins` `Docker` `Kubernetes` `Terraform` `EC2` `EKS` `Prometheus` `Grafana` | Automated 3-tier deployment pipeline with containerization, orchestration, and live monitoring |
+| [**AWS EKS Microservices Pipeline**](https://github.com/mukta3103/aws-eks-devops-platform) | `Terraform` `EKS` `Docker` `GitHub Actions` `ECR` `Route 53` `Prometheus` `Grafana` | End-to-end infrastructure provisioning and automated microservices deployment with observability |
+| [**3-Tier Production DevSecOps CI/CD**](https://github.com/mukta3103/jenkins-k8s-cicd-platform) | `Jenkins` `Docker` `Kubernetes` `Terraform` `EC2` `EKS` `Prometheus` `Grafana` | Automated 3-tier deployment pipeline with containerization, orchestration, and live monitoring |
+
 
 ---
 
@@ -55,8 +56,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
-
-### 📊 GitHub Stats
 
 ### 📊 GitHub Stats
 
