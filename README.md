@@ -59,9 +59,11 @@
 
 ### 📊 GitHub Stats
 
+### 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=mukta3103&show_icons=true&theme=tokyonight&hide_border=true" alt="Yasasvi's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mukta3103&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=mukta3103&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+
 
 
