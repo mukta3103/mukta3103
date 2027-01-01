@@ -17,7 +17,7 @@
 - ☁️ Focused on **Cloud Computing, DevOps, SRE, and Software Engineering**
 - 🛠️ Building end-to-end **CI/CD pipelines, Infrastructure as Code (IaC), and Kubernetes microservices**
 - 📜 Certified in **Claude with Amazon Bedrock** (Anthropic) & **Getting Started with AWS** (Simplilearn)
-- 🌱 Currently sharpening **Data Structures & Algorithms (Python)** and production cloud monitoring
+- 🌱 Currently sharpening **Data Structures & Algorithms (Java)** and production cloud monitoring
 
 ---
 
